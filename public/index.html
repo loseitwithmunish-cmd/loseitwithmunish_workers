@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lose It With Munish | 127 kg to 75 kg Journey</title>
+<meta name="description" content="Follow Munish's weight loss journey from 127 kg to 75 kg starting 1 January 2027. Daily videos, food, workouts and weigh-ins.">
+<meta property="og:title" content="Lose It With Munish">
+<meta property="og:description" content="127 kg to 75 kg. Daily videos starting 1 January 2027.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+
+<div class="modal" id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+  <div class="modal-box">
+    <div class="modal-emoji">🎉</div>
+    <h2 id="welcomeTitle">Thank you for visiting!</h2>
+    <p>Thanks for stopping by and supporting me on my weight loss journey. Every visit keeps me going 💪</p>
+    <button type="button" class="btn btn-primary" id="closeWelcome">Let's go!</button>
+  </div>
+</div>
+
+<header class="nav">
+  <a href="#home" class="logo">Lose It <span>With Munish</span></a>
+  <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="navLinks">
+    <a href="#journey">Journey</a>
+    <a href="#snaps">Snaps</a>
+    <a href="#realme">Real Me</a>
+    <a href="#videos">Videos</a>
+    <a href="#follow">Follow</a>
+    <a href="#collab" class="nav-cta">Collab</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <p class="eyebrow" id="dayBadge">Journey starts 1 January 2027</p>
+    <h1>From <span class="hl-red">127 kg</span> to <span class="hl-green">75 kg</span></h1>
+    <p class="hero-sub">I'm Munish. Starting 1 January 2027 I'm posting a video every day showing what I did, what I ate, and what I weighed. No filters, no shortcuts.</p>
+    <div class="countdown" id="countdown">
+      <div><span id="cdD">0</span><small>Days</small></div>
+      <div><span id="cdH">0</span><small>Hours</small></div>
+      <div><span id="cdM">0</span><small>Mins</small></div>
+      <div><span id="cdS">0</span><small>Secs</small></div>
+    </div>
+    <p class="countdown-label" id="countdownLabel">until Day 1</p>
+    <div class="hero-btns">
+      <a href="#follow" class="btn btn-primary">Follow the journey</a>
+      <a href="#collab" class="btn btn-ghost">Collab with me</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="journey">
+  <h2 class="section-title">The Numbers</h2>
+  <div class="stats">
+    <div class="stat"><span class="stat-val">127 kg</span><span class="stat-lbl">Starting weight</span></div>
+    <div class="stat"><span class="stat-val">75 kg</span><span class="stat-lbl">Goal weight</span></div>
+    <div class="stat"><span class="stat-val">52 kg</span><span class="stat-lbl">To lose</span></div>
+    <div class="stat"><span class="stat-val">6'1"</span><span class="stat-lbl">Height</span></div>
+    <div class="stat stat-bmi"><span class="stat-val" id="bmiCard">36.9</span><span class="stat-lbl">Current BMI · <span id="bmiCat">Obese (Class II)</span></span></div>
+  </div>
+
+  <div class="progress-card">
+    <div class="progress-head">
+      <span>Current: <strong id="curWeight">127 kg</strong></span>
+      <span><strong id="lostKg">0 kg</strong> lost · <strong id="leftKg">52 kg</strong> to go</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-foot"><span>127 kg</span><span id="pctText">0%</span><span>75 kg 🏁</span></div>
+    <p class="bmi">BMI: <strong id="bmiNow">36.9</strong> now → <strong>21.8</strong> at goal</p>
+  </div>
+
+  <h2 class="section-title">The Plan</h2>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-date">31 Dec 2026</div>
+      <h3>Launch video 🎬</h3>
+      <p>My first video goes live on all 3 platforms. I'll lay out the full plan: diet, workouts and how I'll track everything.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-date">1 Jan 2027</div>
+      <h3>Day 1 🔥</h3>
+      <p>The journey officially starts at 127 kg.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-date">Every day</div>
+      <h3>Daily videos 📅</h3>
+      <p>What I did, what I ate and the number on the scale, posted every single day.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot goal"></div>
+      <div class="tl-date">Goal</div>
+      <h3>75 kg 🏆</h3>
+      <p>52 kg down. We get there together.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="snaps">
+  <h2 class="section-title">Where It Starts: 127 kg</h2>
+  <p class="section-sub">These are the "before" photos. Look back here in a few months.</p>
+  <div class="day0">
+    <video id="day0Video" controls playsinline preload="metadata" poster="images/snap1.jpg">
+      <source src="videos/day0.mp4" type="video/mp4">
+    </video>
+    <p class="day0-cap">🎥 Day 0: my current weight and body at 127 kg</p>
+  </div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section class="section" id="realme">
+  <h2 class="section-title">The Real Me 😎</h2>
+  <p class="section-sub">Away from the scale: trips, rivers, road and good vibes. Same guy, getting fitter.</p>
+  <div class="gallery" id="lifeGallery"></div>
+</section>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <img id="lbImg" alt="">
+</div>
+
+<section class="section alt" id="videos">
+  <h2 class="section-title">Latest Videos</h2>
+  <div class="tabs" role="tablist">
+    <button type="button" class="tab active" data-tab="youtube" role="tab">▶ YouTube</button>
+    <button type="button" class="tab" data-tab="instagram" role="tab">📸 Instagram</button>
+    <button type="button" class="tab" data-tab="facebook" role="tab">👍 Facebook</button>
+  </div>
+  <div class="video-panel" id="panel-youtube"></div>
+  <div class="video-panel hidden" id="panel-instagram"></div>
+  <div class="video-panel hidden" id="panel-facebook"></div>
+</section>
+
+<section class="section" id="follow">
+  <h2 class="section-title">Follow Along</h2>
+  <p class="section-sub">A new video every day. Pick your platform.</p>
+  <div class="socials">
+    <a class="social yt" id="linkYoutube" target="_blank" rel="noopener"><span class="s-icon">▶</span><span class="s-name">YouTube</span><span class="s-cta">Subscribe</span></a>
+    <a class="social ig" id="linkInstagram" target="_blank" rel="noopener"><span class="s-icon">📸</span><span class="s-name">Instagram</span><span class="s-cta">Follow</span></a>
+    <a class="social fb" id="linkFacebook" target="_blank" rel="noopener"><span class="s-icon">👍</span><span class="s-name">Facebook</span><span class="s-cta">Like page</span></a>
+  </div>
+</section>
+
+<section class="section alt" id="collab">
+  <h2 class="section-title">Let's Collab 🤝</h2>
+  <p class="section-sub">Brand, coach, nutritionist, gym or fellow creator? Send me your details.</p>
+  <form class="collab-form" id="collabForm" novalidate>
+    <div class="row">
+      <label>Name *<input type="text" name="name" required maxlength="80"></label>
+      <label>Email *<input type="email" name="email" required maxlength="120"></label>
+    </div>
+    <div class="row">
+      <label>Phone / WhatsApp<input type="tel" name="phone" maxlength="20"></label>
+      <label>Brand / Channel<input type="text" name="brand" maxlength="100"></label>
+    </div>
+    <div class="row">
+      <label>Collab type *
+        <select name="collabType" required>
+          <option value="">Select one</option>
+          <option>Brand sponsorship</option>
+          <option>Fitness / Gym</option>
+          <option>Nutrition / Diet</option>
+          <option>Creator collab</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Social profile link<input type="url" name="social" maxlength="200" placeholder="https://"></label>
+    </div>
+    <label>Message *<textarea name="message" rows="4" required maxlength="1000"></textarea></label>
+    <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit" class="btn btn-primary" id="collabBtn">Send collab request</button>
+    <p class="form-msg" id="formMsg" aria-live="polite"></p>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Lose It With Munish · 127 → 75 kg</p>
+  <p class="privacy">For analytics, this site logs visitor IP address, approximate location, network provider, device and browser details, and pages visited. Collab form details are used only to respond to your request.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
